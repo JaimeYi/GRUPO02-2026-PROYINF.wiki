@@ -1,1 +1,3 @@
-Esta es la Wiki del grupo 04
+# Wiki grupo 04
+
+Los aspectos en los que se ha trabajado se presentan a continuación:
