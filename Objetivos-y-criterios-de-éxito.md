@@ -48,4 +48,4 @@ Objetivo 10. Criterios de admisibilidad parametrizables
 	- Tiempo de respuesta ≤ 2 segundos (P95) y feedback claro y motivo general en caso de rechazo.
 Objetivo 11. Opciones ajustadas al cliente
 
-        - Préstamo ajustable a partir de un valor máximo determinado por la simulación y Scoring.
+    - Préstamo ajustable a partir de un valor máximo determinado por la simulación y Scoring.
