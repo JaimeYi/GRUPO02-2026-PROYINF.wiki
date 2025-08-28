@@ -15,7 +15,7 @@ Objetivo 3. Rapidez E2E con ruta express (campañas)
 	
 Objetivo 4. Simulador atractivo y reanudable (historial)
 
-	- Conversión Simulación→Solicitud ≥ 15% (campaña) / ≥ 10% (no-campaña).
+	- Conversión Simulación a Solicitud ≥ 15% (campaña) / ≥ 10% (no-campaña).
 	- Tiempo de simulación P95 ≤ 30 s.
 	- Seguimiento de simulaciones realizadas por usuario
 
