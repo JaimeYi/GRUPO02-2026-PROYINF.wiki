@@ -1,19 +1,16 @@
 Objetivo 1. Accesible para todos 
 
 	- 0 issues A/AA en auditoría + navegación intuitiva.
-	
 	- Web Content Accessibility Guidelines (WCAG).
 	
 Objetivo 2. Cumplimiento y seguridad
 
 	- Cumplir con el 100% de los requisitos regulatorios/privacidad por legislación chilena y la CMF.
-	
 	- Modelamiento de amenazas y sin brechas de seguridad críticas en el sistema.
 
 Objetivo 3. Rapidez E2E con ruta express (campañas)
 
 	- No-campaña: P95 ≤ 5 min, P50 ≤ 2 min hasta contrato.
-	
 	- Campaña: P95 ≤ 2 min sin intervención; flujo ≤ 6 pasos y ≤ 20 campos (sin contar uploads).
 	
 Objetivo 4. Simulador atractivo y reanudable (historial)
@@ -37,7 +34,6 @@ Objetivo 7. 100% digital y 24/7 con continuidad
 Objetivo 8. Control de riesgo (scoring alineado, explicable, auditable)
 
 	- Tasa de aprobación dentro de ±2 pp de la política (pruebas).
-	
 	- Tasa de falsos negativos y tasa de falsos positivos  ≤ 5%.
 
 Objetivo 9. Transparencia en reglas de pago y condiciones
