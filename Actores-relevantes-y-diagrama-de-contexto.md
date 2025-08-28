@@ -1,4 +1,4 @@
-## Actores:
+## Actores
 1. Cliente
 2. Servicios de autenticación e identidad (biometria y claveúnica)
 3. Servicios de firma digital (eCert)
