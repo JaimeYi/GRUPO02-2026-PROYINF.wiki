@@ -29,6 +29,7 @@ Objetivo 6. Eficiencia operativa (STP alto, menos toques)
 	- STP total ≥ 70%; STP campañas ≥ 80%.
 	- Toques humanos ≤ 0.3 por operación (promedio).
 Objetivo 7. 100% digital y 24/7 con continuidad
+
 	- Disponibilidad objetivo 99.9% backend.
 	- RTO ≤ 60 min y RPO ≤ 15 min definidos en diseño.
 
