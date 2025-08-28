@@ -1,6 +1,7 @@
 Objetivo 1. Accesible para todos 
 
-	- 0 issues A/AA en auditoría + navegación intuitiva.
+        - Navegación y selección de opciones intuitivas
+	- 0 issues A/AA en auditoría
 	- Web Content Accessibility Guidelines (WCAG).
 	
 Objetivo 2. Cumplimiento y seguridad
@@ -34,7 +35,7 @@ Objetivo 7. 100% digital y 24/7 con continuidad
 Objetivo 8. Control de riesgo (scoring alineado, explicable, auditable)
 
 	- Tasa de aprobación dentro de ±2 pp de la política (pruebas).
-	- Tasa de falsos negativos y tasa de falsos positivos  ≤ 5%.
+	- Tasa de falsos negativos y tasa de falsos positivos ≤ 5%.
 
 Objetivo 9. Transparencia en reglas de pago y condiciones
 
@@ -45,3 +46,6 @@ Objetivo 10. Criterios de admisibilidad parametrizables
 
 	- El 100% de las reglas/umbrales clave (ej: edad mínima, ingreso mínimo, relación deuda/ingreso, score mínimo) pueden modificarse sin recompilar ni desplegar código.
 	- Tiempo de respuesta ≤ 2 segundos (P95) y feedback claro y motivo general en caso de rechazo.
+Objetivo 11. Opciones ajustadas al cliente
+
+        - Préstamo ajustable a partir de un valor máximo determinado por la simulación y Scoring.
