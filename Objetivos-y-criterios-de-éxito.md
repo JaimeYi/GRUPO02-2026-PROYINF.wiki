@@ -1,4 +1,5 @@
 Objetivo 1. Accesible para todos 
+
 	- 0 issues A/AA en auditoría + navegación intuitiva.
 	
 	-  Web Content Accessibility Guidelines (WCAG).
