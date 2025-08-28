@@ -22,8 +22,10 @@ Objetivo 4. Simulador atractivo y reanudable (historial)
 	- Seguimiento de simulaciones realizadas por usuario
 
 Objetivo 5. Integraciones críticas encapsuladas y resilientes
+
 	- P95 por integración ≤ 1 s; errores ≤ 0.5% con reintentos idempotentes.
 Objetivo 6. Eficiencia operativa (STP alto, menos toques)
+
 	- STP total ≥ 70%; STP campañas ≥ 80%.
 	- Toques humanos ≤ 0.3 por operación (promedio).
 Objetivo 7. 100% digital y 24/7 con continuidad
