@@ -1,1 +1,1 @@
-![Modelo Dominio](https://github.com/user-attachments/assets/5edc9f47-496e-4400-8506-8ac1a7ba192d)
+<img width="1970" height="977" alt="Modelo Dominio" src="https://github.com/user-attachments/assets/5e4ff24e-7c50-4497-ae7a-1e6542a575bb" />
