@@ -12,4 +12,4 @@
 - #### Servicio de notificaciones
     - Medio de comunicación con el cliente. Vía mensajería instantánea, correo electrónico, etc.
 ## Diagrama de contexto
-<img width="1140" height="1140" alt="Diagrama en blanco (1)" src="https://github.com/user-attachments/assets/cd647750-285a-4373-b56d-029e4b8fe391" />
+<img width="750" height="750" alt="Diagrama en blanco (1)" src="https://github.com/user-attachments/assets/cd647750-285a-4373-b56d-029e4b8fe391" />
