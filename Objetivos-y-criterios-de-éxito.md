@@ -1,4 +1,4 @@
-### 1) Accesible para todos (WCAG AA, lenguaje claro)
+### 1) Accesible para todos
 - **Logro:** la UI se usa con teclado, los textos son comprensibles y se cumple WCAG AA.
 - **Evidencia:** informe de accesibilidad sin observaciones A/AA y checklist manual (lector de pantalla, foco, contraste).
 
