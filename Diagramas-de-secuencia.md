@@ -9,10 +9,9 @@
 [SolicitudPrestamo.pdf](https://github.com/user-attachments/files/22586564/SolicitudPrestamo.pdf)
 
 
-
 ### Desembolso inmediato
-<img width="1920" height="1080" alt="diagramaDeSecuenciaHU4" src="https://github.com/user-attachments/assets/5784b166-de3e-4ecf-978b-30e071b33a92" />
 
-[Desembolso-inmediato.pdf](https://github.com/user-attachments/files/22585956/HU4.pdf)
+![desembolsoinmediato](https://github.com/user-attachments/assets/d8f623bb-2002-4924-a819-fbf3d60c5381)
 
+[desembolso-inmediato.pdf](https://github.com/user-attachments/files/22586708/desembolso-inmediato.pdf)
 
