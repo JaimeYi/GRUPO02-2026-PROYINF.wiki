@@ -44,7 +44,7 @@ Al terminar de trabajar con los contenedores se tienen dos opciones:
 2. Bajar los contenedores directamente desde la aplicación Docker Desktop.
 
 ## Comandos útiles 
-  - **docker compose up**: Levantar el proyecto sin volver a construir las imágenes.
+  - `docker compose up`: Levantar el proyecto sin volver a construir las imágenes.
   - **docker compose up -d**: Levantar el proyecto en segundo plano.
   - **docker compose ps**: Estado de los servicios que están corriendo.
   - **docker compose logs -f**: Ver los logs en tiempo real de todos los servicios.
