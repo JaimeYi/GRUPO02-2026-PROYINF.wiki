@@ -15,7 +15,7 @@ git clone https://github.com/JaimeYi/GRUPO04-2025-PROYINF.git
 
 (debe tener docker-desktop abierto en todo momento)
 
-1. Abrir terminal y navegar hasta la carpeta ~/GRUPO04-2025-PROYINF/Proyecto/server.
+1. Abrir terminal y navegar hasta la carpeta `~/GRUPO04-2025-PROYINF/Proyecto/server`.
 
 2. Ejecutar comando `docker compose up --build` (Esto instalará las dependencias lo cual suele demorar un poco la primera vez).
 
@@ -45,22 +45,22 @@ Al terminar de trabajar con los contenedores se tienen dos opciones:
 
 ## Comandos útiles 
   - `docker compose up`: Levantar el proyecto sin volver a construir las imágenes.
-  - **docker compose up -d**: Levantar el proyecto en segundo plano.
-  - **docker compose ps**: Estado de los servicios que están corriendo.
-  - **docker compose logs -f**: Ver los logs en tiempo real de todos los servicios.
-  - **docker compose logs -f nombre_servicio**: Ver los logs en tiempo real de un servicio específico.
-  - **docker compose restart nombre_servicio**: Reiniciar un servicio específico.
-  - **docker compose down**: Detener todos los contenedores sin eliminar volúmenes.
+  - `docker compose up -d`: Levantar el proyecto en segundo plano.
+  - `docker compose ps`: Estado de los servicios que están corriendo.
+  - `docker compose logs -f`: Ver los logs en tiempo real de todos los servicios.
+  - `docker compose logs -f nombre_servicio`: Ver los logs en tiempo real de un servicio específico.
+  - `docker compose restart nombre_servicio`: Reiniciar un servicio específico.
+  - `docker compose down`: Detener todos los contenedores sin eliminar volúmenes.
 
 # Guía para levantar React (Frontend)
 
 ## Ejecución para desarrollo
 
-1. Abrir un terminal y navegar hasta el directorio ~/GRUPO04-2025-PROYINF/Proyecto/client.
-2. Ejecutar nmp install; esto instalará las dependencias especificadas en package.json.
-3. Ejecutar nmp start
-4. Ya tienes el frontend ejecutandose en http://localhost:3000/
+1. Abrir un terminal y navegar hasta el directorio `~/GRUPO04-2025-PROYINF/Proyecto/client`.
+2. Ejecutar `nmp install`; esto instalará las dependencias especificadas en package.json.
+3. Ejecutar `nmp start`
+4. Ya tienes el frontend ejecutandose en `http://localhost:3000/`
 
 ## Otros comandos
-En caso de querer generar la 'build' final para producción se debe ejecutar npm run build.
+En caso de querer generar la 'build' final para producción se debe ejecutar `npm run build`.
 Más detalles en [deployment](https://facebook.github.io/create-react-app/docs/deployment).
