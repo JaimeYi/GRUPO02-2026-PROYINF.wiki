@@ -6,3 +6,6 @@ Los aspectos en los que se ha trabajado se presentan a continuación:
 
 Guía para levantar el proyecto:
 - [Cómo levantar el proyecto](https://github.com/JaimeYi/GRUPO04-2025-PROYINF/wiki/C%C3%B3mo-levantar-el-proyecto)
+
+Prototipo del proyecto:
+- [Prototipo](https://github.com/JaimeYi/GRUPO04-2025-PROYINF/wiki/Prototipo-de-funcionamiento)
