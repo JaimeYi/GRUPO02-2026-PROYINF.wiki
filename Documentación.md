@@ -1,5 +1,5 @@
 A continuación se encuentran la documentación de cada una de las APIs disponibles y utilizadas en el proyecto:
-# Scoring – APIs del Backend
+# Scoring - APIs del Backend
 > **Servicio usado:** `src/services/scoring.service.js`  
 > **Config por defecto:** `src/config/scoring.config.js`
 
