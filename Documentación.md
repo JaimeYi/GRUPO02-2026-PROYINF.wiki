@@ -1,0 +1,76 @@
+A continuación se encuentran la documentación de cada una de las APIs disponibles y utilizadas en el proyecto:
+# Scoring – APIs del Backend
+> **Servicio usado:** `src/services/scoring.service.js`  
+> **Config por defecto:** `src/config/scoring.config.js`
+
+---
+
+## Calcular Score
+### Llamado de API
+**POST** `/api/score/compute`  
+**Headers:** `Content-Type: application/json`
+
+**Body (JSON) – validado por `validate(scoringInputSchema)`:** (ejemplo)
+```json
+{
+  "ingresoMensual": 1200000,
+  "cuotaEstimada": 150000,
+  "mesesAntiguedadLaboral": 18,
+  "deudasVigentes": 200000,
+  "morosidad": false,
+  "protestos": false,
+  "edad": 29
+}
+```
+Todos los campos deben ir en la raíz del body.
+***
+### Respuesta
+**200 OK (JSON)**
+```
+{
+  "score": 79,
+  "breakdown": {
+    "capacidadPago": 28,
+    "antiguedad": 16,
+    "endeudamiento": 18,
+    "historial": 10,
+    "edad": 7
+  },
+  "usedConfig": {
+    "totalMin": 1,
+    "totalMax": 100,
+    "weights": {
+      "capacidadPago": 40,
+      "antiguedad": 15,
+      "endeudamiento": 20,
+      "historial": 20,
+      "edad": 5
+    },
+    "capacidadPago": { "ratioGood": 0.2, "ratioBad": 0.5 },
+    "antiguedad": { "monthsFull": 24 },
+    "endeudamiento": { "ratioGood": 0.2, "ratioBad": 1.0 },
+    "historial": {
+      "base": 20, "min": 0, "max": 20,
+      "penalty": { "morosidad": 12, "protestos": 8 }
+    },
+    "edad": {
+      "youngMin": 21, "idealMin": 25, "idealMax": 65,
+      "ptsYoungBelow": 0, "ptsYoungBand": 2, "ptsIdeal": 5, "ptsSenior": 3
+    }
+  }
+}
+```
+- `score`: entero dentro de [totalMin, totalMax] (por defecto 1..100).
+- `breakdown`: puntaje por componente ya ponderado.
+- `usedConfig`: config efectiva utilizada para ese cálculo (se eliminará en producción, utilizado para debug).
+***
+### Errores
+- 400 / 422: body inválido o fuera de esquema.
+- 500: error interno.
+***
+### Funcionamiento
+Cuando llega la petición a `/api/score/compute`, primero pasa por el validador `validate(scoringInputSchema)`, que asegura que el cuerpo tenga la forma y los tipos esperados. Si la validación es correcta, el controlador `scoreController.compute` toma el cuerpo tal cual (`req.body`) como input y delega el trabajo en el servicio `computeScore`. El servicio arma la configuración efectiva combinando la configuración por defecto (`defaultConfig`) con cualquier override que exista en memoria (`runtimeOverride`); esas reglas determinan pesos, umbrales y tramos que guían el cálculo.
+
+Con esa configuración, se computan cinco subpuntajes: capacidad de pago y endeudamiento se obtienen mapeando linealmente los ratios cuotaEstimada/ingresoMensual y deudasVigentes/ingresoMensual entre sus umbrales “bueno” (puntaje 1) y “malo” (puntaje 0); antiguedad normaliza los meses trabajados respecto de monthsFull hasta un máximo de 1; historial parte de un base, descuenta penalizaciones por morosidad y protestos, acota el resultado entre min y max y luego lo normaliza; y edad asigna puntos según el tramo (young, ideal, senior). Cada subpuntaje, ya acotado a [0,1], se multiplica por su peso correspondiente y se redondea.
+
+Finalmente, el servicio suma los componentes, reescala la suma para que sea consistente con totalMax del modelo, limita el resultado al rango [totalMin, totalMax] y lo redondea. Devuelve un objeto con el score final, el breakdown por componente y la usedConfig aplicada. El controlador envía ese objeto como respuesta JSON.
