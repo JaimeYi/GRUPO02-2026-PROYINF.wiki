@@ -26,7 +26,7 @@ Todos los campos deben ir en la raíz del body.
 ***
 ### Respuesta
 **200 OK (JSON)**
-```
+```json
 {
   "score": 79,
   "breakdown": {
@@ -74,3 +74,67 @@ Cuando llega la petición a `/api/score/compute`, primero pasa por el validador 
 Con esa configuración, se computan cinco subpuntajes: capacidad de pago y endeudamiento se obtienen mapeando linealmente los ratios cuotaEstimada/ingresoMensual y deudasVigentes/ingresoMensual entre sus umbrales “bueno” (puntaje 1) y “malo” (puntaje 0); antiguedad normaliza los meses trabajados respecto de monthsFull hasta un máximo de 1; historial parte de un base, descuenta penalizaciones por morosidad y protestos, acota el resultado entre min y max y luego lo normaliza; y edad asigna puntos según el tramo (young, ideal, senior). Cada subpuntaje, ya acotado a [0,1], se multiplica por su peso correspondiente y se redondea.
 
 Finalmente, el servicio suma los componentes, reescala la suma para que sea consistente con totalMax del modelo, limita el resultado al rango [totalMin, totalMax] y lo redondea. Devuelve un objeto con el score final, el breakdown por componente y la usedConfig aplicada. El controlador envía ese objeto como respuesta JSON.
+
+# UserManagement
+> **Servicio usado:** `src/services/userManagement.service.js`  
+
+---
+## Crear sesión de invitado
+### Llamado de API
+**POST** `/api/userManagement/guest-session`  
+**Headers:** `Content-Type: application/json` 
+**Credentials:** `include`
+**Body (JSON):**(ejemplo)
+```json
+{
+  "rut": "12345678-9",
+  "correo": "example@mail.com",
+  "telefono": "923458765"
+}
+```
+***
+### Respuesta
+**200 OK (JSON)**
+```json
+{
+  "sessionId": "eyJhbGciOiJIUzI1...YlUpgu4",
+  "userType": "noCliente",
+  "rut": "12345678-9",
+  "correo": "example@mail.com",
+  "telefono": "923458765"
+}
+```
+- `sessionId`: token con valor aleatorio el cual sirve como ID.
+- `userType`: String determinando que el usuario es un `noCliente`.
+- `rut`, `correo`, `telefono`: Datos ingresados anteriormente en el body.
+***
+### Errores
+- 500: Error interno.
+***
+### Funcionamiento
+Cuando llega la petición a `/api/userManagement/guest-session` se comienza generando una ID de sesión para el invitado. Luego, se recogen los datos enviados en el body del request, se crea el **Payload**, el cual junta todos los datos (ID creada, tipo de usuario y datos personales del invitado) en un solo objeto de *JavaScript*. Se crea un token, el cual se firma con una clave secreta y se entrega la cookie al browser del usuario.
+
+## Registrar usuario
+### Llamado de API
+**POST** `/api/userManagement/register`  
+**Headers:** `Content-Type: application/json` 
+**Body (JSON):**(ejemplo)
+```json
+{
+  "rut": "12345678-9",
+  "nombre": "Name Lastname",
+  "correo": "example@mail.com",
+  "telefono": "923450987",
+  "contrasena": "password",
+  "ocupacion": "programador",
+  "ingresoLiquido": 1500000,
+  "direccion": "Puente Alto"
+}
+```
+***
+### Respuesta
+**201 CREATED (Cookie)**: Código de éxito al crear usuario.
+***
+### Errores
+409: Datos duplicados
+500: Error interno
