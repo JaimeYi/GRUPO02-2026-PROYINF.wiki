@@ -9,3 +9,6 @@ Guía para levantar el proyecto:
 
 Prototipo del proyecto:
 - [Prototipo](https://github.com/JaimeYi/GRUPO04-2025-PROYINF/wiki/Prototipo-de-funcionamiento)
+
+Documentación APIs creadas:
+- [Documentación](https://github.com/JaimeYi/GRUPO04-2025-PROYINF/wiki/Documentaci%C3%B3n)
