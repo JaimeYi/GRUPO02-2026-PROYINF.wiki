@@ -138,3 +138,6 @@ Cuando llega la petición a `/api/userManagement/guest-session` se comienza gene
 ### Errores
 409: Datos duplicados
 500: Error interno
+***
+### Funcionamiento
+Cuando llega la petición a `/api/userManagement/register` se busca el rut y el correo proporcionados en el body del request en la base de datos, en caso de encontrarse se retorna un código de error 409. En caso contrario, se hashea la contraseña dada en el request y se insertan los datos personales del usuario en la base de datos.
