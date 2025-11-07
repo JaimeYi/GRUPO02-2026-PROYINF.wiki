@@ -53,8 +53,8 @@ Al terminar de trabajar con los contenedores se tienen dos opciones:
 ## Ejecución para desarrollo
 
 1. Abrir un terminal y navegar hasta el directorio `~/GRUPO04-2025-PROYINF/Proyecto/client`.
-2. Ejecutar `nmp install`; esto instalará las dependencias especificadas en package.json.
-3. Ejecutar `nmp start`
+2. Ejecutar `npm install`; esto instalará las dependencias especificadas en package.json.
+3. Ejecutar `npm start`
 4. Ya tienes el frontend ejecutandose en `http://localhost:3000/`
 
 ## Otros comandos
