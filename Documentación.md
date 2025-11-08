@@ -258,3 +258,40 @@ Se retorna un JSON todos los campos registrados de las últimas 10 simulaciones 
 500: Error interno.
 ### Funcionamiento
 Cuando llega la request a `/api/simulator/simulationHistory` se realiza una consulta a la base de datos en donde se solicitan todos los campos de los últimos 10 registros que correspondan al rut indicado (si es que en la request el `userType` es "cliente") o al Guest Session ID (si es que en la request el `userType` es "noCliente").
+---
+# Analizar sueldo líquido desde PDF (iaHelper)
+### Llamado de API
+**POST** `/api/pdfParser/`  
+**Headers:** `Content-Type: multipart/form-data`  
+**Body (form-data):**
+- **pdfFile**: archivo **PDF** con la liquidación de sueldo (campo **file**).
+
+**Ejemplo (cURL):**
+```bash
+curl -X POST http://localhost:5000/api/pdfParser/ \
+  -H "Accept: application/json" \
+  -F "pdfFile=@/ruta/a/liquidacion.pdf;type=application/pdf"
+```
+### Respuesta
+**200 OK (JSON)**
+```
+{ "answer": "650000" }
+```
+- `answer` es un string con el sueldo líquido detectado sin puntos ni comas.
+- Si el modelo no encuentra un monto válido, debería retornar "-1" como texto.
+
+### Errores
+**400 Bad Request**
+```
+{ "error": "Falta el archivo PDF." }
+```
+**500 Internal Server Error**
+```
+{ "error": "Error al analizar PDF." }
+```
+### Funcionamiento
+Al recibir la petición, **Multer** procesa el formulario `multipart/form-data` y guarda temporalmente el archivo subido en la carpeta `src/uploads`. El controlador (`getSalaryPDF`) valida que exista `req.file`; si falta, responde con **400**. Si el archivo está presente, construye un prompt fijo en español, especializado en analizar liquidaciones de sueldo: le pide a la IA que lea el PDF y devuelva solo el sueldo líquido como un número (sin separadores) o -1 si no hay un monto válido.
+
+Con ese prompt y el req (que contiene la ruta del PDF temporal), el controlador llama al servicio `iaCall`. Dentro del servicio, el archivo se convierte a una “parte generativa” (`fileToGenerativePart`) y se elimina inmediatamente del disco con `fs.unlinkSync` para no acumular archivos. Luego se arma el contenido para el modelo como una lista con el texto del prompt y el PDF, y se invoca a Gemini 2.5 Flash mediante `@google/genai (ai.models.generateContent({ model: "gemini-2.5-flash", contents: parts }))`. Si la llamada es exitosa, se extrae `response.text` (el texto devuelto por la IA) y se regresa al controlador. Si ocurre cualquier excepción, el servicio devuelve -1.
+
+De vuelta en el controlador, si el servicio entregó -1, se responde con **500** y un mensaje de error; de lo contrario, se retorna **200** con {"answer": <texto devuelto por la IA>}. En condiciones normales, ese texto será el monto del sueldo líquido sin puntos ni comas, tal como lo exige el prompt.
