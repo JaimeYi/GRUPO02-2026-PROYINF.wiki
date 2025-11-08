@@ -207,3 +207,54 @@ Se retorna un JSON con los datos del usuario (el contenido del JSON variará dep
 ***
 ### Funcionamiento
 Cuando llega la request a `/api/userManagement/verify` se extrae el token del request y se verifica si dicho token pertenece a un cliente, si es asi, se define la variable del JSON de retorno "userType" como "cliente", en caso de no pertenecer a un cliente se realiza el mismo proceso pero para los no clientes. Por último, si no pertenece a ninguno de los dos posibles casos, se deniega el acceso.
+
+# Simulador
+> Servicio usado: `src/services/simulator.service.js`
+
+---
+
+## Calcular crédito
+### Llamado de API
+**POST** `/api/simulator/calculateCredit`
+**Headers:** `Content-Type: application/json`
+**Body (JSON):** (ejemplo)
+```json
+{
+    "montoSimulacion": "<monto a simular>",
+    "plazoCredito": "<cantidad de cuotas seleccionadas>",
+    "seguroDeDegravamen": "true/false",
+    "seguroDeCesantia": "true/false",
+    "userType": "<cliente/noCliente>",
+    "userID": "<IDGuestSession/rutCliente>"
+}
+```
+***
+### Respuesta
+**200 OK (JSON)**
+```json
+{
+    "cuotaMensual": "<monto de la cuota mensual>",
+    "ctc": "<CTC calculado>",
+    "tasaInteres": "<tasa de interes del crédito>",
+    "cae": "<Crédito Anual Equivalente calculado>",
+    "costoSeguros": "<Costo de seguros total calculado>"
+}
+```
+***
+### Errores
+500: Error interno.
+***
+### Funcionamiento
+Cuando llega la petición a `/api/simulator/calculateCredit`, se comienza calculando el costo total de los seguros, el principal total financiado y el monto de las cuotas mensuales. Una vez teniendo estos calculados se calcula el CTC, la tasa mensual real y el CAE. Luego se ingresan los datos de la request en la base de datos y finalmente se entregan los distintos parámetros del préstamo simulado.
+## Historial de simulaciones
+### Llamado de API
+**GET** `/api/simulator/simulationHistory`
+**credentials:** `include`
+***
+### Respuesta
+**200 OK (JSON)**
+Se retorna un JSON todos los campos registrados de las últimas 10 simulaciones realizadas.
+### Errores
+500: Error interno.
+### Funcionamiento
+Cuando llega la request a `/api/simulator/simulationHistory` se realiza una consulta a la base de datos en donde se solicitan todos los campos de los últimos 10 registros que correspondan al rut indicado (si es que en la request el `userType` es "cliente") o al Guest Session ID (si es que en la request el `userType` es "noCliente").
