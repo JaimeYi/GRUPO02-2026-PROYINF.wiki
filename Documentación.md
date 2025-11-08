@@ -160,7 +160,7 @@ Cuando llega la petición a `/api/userManagement/register` se busca el rut y el 
 {
     "message": "Login exitoso",
     "name": "<nombre del usuario>",
-    "user": payload
+    "user": "payload"
 }
 ```
 - `message`: Mensaje de éxito.
