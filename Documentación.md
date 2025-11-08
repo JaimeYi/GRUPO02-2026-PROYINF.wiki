@@ -257,7 +257,9 @@ Se retorna un JSON todos los campos registrados de las últimas 10 simulaciones 
 ### Errores
 500: Error interno.
 ### Funcionamiento
+
 Cuando llega la request a `/api/simulator/simulationHistory` se realiza una consulta a la base de datos en donde se solicitan todos los campos de los últimos 10 registros que correspondan al rut indicado (si es que en la request el `userType` es "cliente") o al Guest Session ID (si es que en la request el `userType` es "noCliente").
+
 ---
 # Analizar sueldo líquido desde PDF (iaHelper)
 ### Llamado de API
