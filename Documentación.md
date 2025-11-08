@@ -193,3 +193,16 @@ Al ingresar el request en `/api/userManagement/logout`, se les establece tiempo 
 
 ## Verificar sesión
 ### Llamado de API
+**GET** `/api/userManagement/verify`
+**credentials:** `include`
+***
+### Respuesta
+**200 OK (JSON)**
+Se retorna un JSON con los datos del usuario (el contenido del JSON variará dependiendo de si la verificación se realiza con un cliente o si se realiza con un no cliente).
+***
+### Errores
+403: Acceso denegado por token invalido.
+401: Acceso no autorizado por inexistencia de token.
+***
+### Funcionamiento
+Cuando llega la request a `/api/userManagement/verify` se extrae el token del request y se verifica si dicho token pertenece a un cliente, si es asi, se define la variable del JSON de retorno "userType" como "cliente", en caso de no pertenecer a un cliente se realiza el mismo proceso pero para los no clientes. Por último, si no pertenece a ninguno de los dos posibles casos, se deniega el acceso.
