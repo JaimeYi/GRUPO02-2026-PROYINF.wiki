@@ -152,6 +152,7 @@ Cuando llega la petición a `/api/userManagement/register` se busca el rut y el 
     "rut": "12345678-9",
     "password": "password"
 }
+```
 ***
 ### Respuesta
 **200 OK (JSON)**
