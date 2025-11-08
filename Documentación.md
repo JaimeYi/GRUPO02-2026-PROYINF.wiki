@@ -261,7 +261,8 @@ Se retorna un JSON todos los campos registrados de las últimas 10 simulaciones 
 Cuando llega la request a `/api/simulator/simulationHistory` se realiza una consulta a la base de datos en donde se solicitan todos los campos de los últimos 10 registros que correspondan al rut indicado (si es que en la request el `userType` es "cliente") o al Guest Session ID (si es que en la request el `userType` es "noCliente").
 
 ---
-# Analizar sueldo líquido desde PDF (iaHelper)
+# iaHelper
+## Analizar PDF con Gemini
 ### Llamado de API
 **POST** `/api/pdfParser/`  
 **Headers:** `Content-Type: multipart/form-data`  
@@ -271,7 +272,6 @@ Cuando llega la request a `/api/simulator/simulationHistory` se realiza una cons
 **Ejemplo (cURL):**
 ```bash
 curl -X POST http://localhost:5000/api/pdfParser/ \
-  -H "Accept: application/json" \
   -F "pdfFile=@/ruta/a/liquidacion.pdf;type=application/pdf"
 ```
 ### Respuesta
