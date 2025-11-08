@@ -141,3 +141,55 @@ Cuando llega la petición a `/api/userManagement/guest-session` se comienza gene
 ***
 ### Funcionamiento
 Cuando llega la petición a `/api/userManagement/register` se busca el rut y el correo proporcionados en el body del request en la base de datos, en caso de encontrarse se retorna un código de error 409. En caso contrario, se hashea la contraseña dada en el request y se insertan los datos personales del usuario en la base de datos.
+
+## Inicio de sesión
+### Llamado de API
+**POST** `/api/userManagement/login`
+**Headers:** `Content-Type: application/json`
+**Body (JSON):** (ejemplo)
+```json
+{
+    "rut": "12345678-9",
+    "password": "password"
+}
+***
+### Respuesta
+**200 OK (JSON)**
+```json
+{
+    "message": "Login exitoso",
+    "name": "<nombre del usuario>",
+    "user": payload
+}
+```
+- `message`: Mensaje de éxito.
+- `name`: Nombre del usuario que inicia sesión.
+- `user`: Payload con los datos relevantes del usuario.
+
+Además se retorna una Cookie al browser del cliente para mantener su sesión iniciada.
+***
+### Errores
+- 401: Credenciales de inicio de sesión incorrectas.
+- 500: Error interno.
+### Funcionamiento
+Al llegar una petición a `/api/userManagement/login`, se busca el rut de la request en la base de datos, si no se encuentra se retorna un código de error 401. En caso contrario, se compara la contraseña proporcionada con la contraseña ya registrada anteriormente en la base de datos, si coinciden se crea la Cookie de sesión y se retorna un json, en caso contrario se retorna un código de error 401.
+
+## Cerrar sesión del usuario
+### Llamado de API
+**POST** `/api/userManagement/logout`
+**Headers:** `Content-Type: application/json`
+**Body (JSON):** No se necesita Body.
+***
+### Respuesta
+**200 OK (JSON)**
+```json
+{
+    "message": "Sesión cerrada correctamente."
+}
+```
+- `message`: Mensaje de éxito al cerrar sesión.
+### Funcionamiento
+Al ingresar el request en `/api/userManagement/logout`, se les establece tiempo de vida 0 a las Cookies `guest_session` y `token`, para que de esta manera estas dos Cookies expiren inmediatamente. Por último se retorna un código de éxito 200.
+
+## Verificar sesión
+### Llamado de API
