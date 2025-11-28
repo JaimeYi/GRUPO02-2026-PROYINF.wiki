@@ -12,3 +12,6 @@ Prototipo del proyecto:
 
 Documentación APIs creadas:
 - [Documentación](https://github.com/JaimeYi/GRUPO04-2025-PROYINF/wiki/Documentaci%C3%B3n)
+
+Resultado del proyecto:
+- [Resultados](https://github.com/JaimeYi/GRUPO04-2025-PROYINF/wiki/Resultado-del-Proyecto)
