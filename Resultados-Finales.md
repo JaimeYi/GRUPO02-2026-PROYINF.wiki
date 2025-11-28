@@ -1,11 +1,11 @@
 ## Funciones empleadas
-1. *Simulador de préstamos (monto, plazo, tasa de interés y valor cuota)*: Se emplea correctamente el simulador de prestamos con todas las características solicitadas.
-2. *Historial de simulaciones*: Se emplea un historial funcional que permite volver a obtener simulaciones pasadas.
-3. *Recepción digital de antecedentes y documentos de respaldo*: Se genera un sistema de recepción de antecedentes, los cuales son revisados por Gemini mediante su API.
-4. *Frontend disruptivo y novedoso*: Se implementa una estética disruptiva con colores y transparencias, que se aleja de la estética de "tonos de grises" actual.
+1. **Simulador de préstamos (monto, plazo, tasa de interés y valor cuota)**: Se emplea correctamente el simulador de prestamos con todas las características solicitadas.
+2. **Historial de simulaciones**: Se emplea un historial funcional que permite volver a obtener simulaciones pasadas.
+3. **Recepción digital de antecedentes y documentos de respaldo**: Se genera un sistema de recepción de antecedentes, los cuales son revisados por Gemini mediante su API.
+4. **Frontend disruptivo y novedoso**: Se implementa una estética disruptiva con colores y transparencias, que se aleja de la estética de "tonos de grises" actual.
 
 ## Funciones pendientes de emplear
-1. Desembolso del préstamo a la cuenta bancaria del cliente.
-2. Sistema de scoring automatizado.
-3. Validación de antecedentes (DICOM).
-4. Validación biométrica y clave única.
+1. **Desembolso del préstamo a la cuenta bancaria del cliente**: Debido a que aún no tenemos acceso a API's que conecten bancos no pudimos implementar esta función
+2. **Sistema de scoring automatizado**: 
+3. **Validación de antecedentes (DICOM)**: Debido a la falta de conexión con las API's de antecedentes no pudimos implementar esta función.
+4. **Validación biométrica y clave única**:Debido a la falta de conexión con las API's de clave única y biometría no pudimos implementar esta función.
