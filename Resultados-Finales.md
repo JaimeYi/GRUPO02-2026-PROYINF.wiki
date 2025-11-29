@@ -14,9 +14,9 @@
 ## Matriz de trazabilidad
 |       | HU1: Simulación de Préstamo | HU2: Solicitud de préstamo 100% digital | HU3: Desembolso inmediato | HU4: Evaluación de Riesgo Automatizada | HU5: Pago de cuotas | HU6: Interfaz disruptiva y novedosa |
 |-------|----------------------------|---------------------|--------------|--------------------|---------------|--------|
-| RQ-01 | El sistema debe permitir login de cliente | HU-03 | #12 | c43fd29 | TC-01 Login Valido | ✔ Completado |
-| RQ-02 | Simulación de crédito con cuotas | HU-07 | #25 | f19a7bb | TC-08 Cálculo Cuota | ⚠ En progreso |
-| RQ-03 | Pago Webpay Transbank | HU-11 | #40 | 88ce1d1 | TC-12 Pago Aprobado | ❌ Pendiente |
+| RQ-01 |  |  |  |  |  |  |
+| RQ-02 |  |  |  |  |  |  |
+| RQ-03 |  |  |  |  |  |  |
 
 ## Conclusiones finales
 A pesar del nivel de avance se logró obtener mejoras marginales por sobre las plataformas de solicitud de credito digitales actualmente en el mercado,
