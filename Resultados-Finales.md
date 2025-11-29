@@ -12,6 +12,11 @@
 4. **Validación biométrica y clave única**:Debido a la falta de conexión con las API's de clave única y biometría no pudimos implementar esta función.
 
 ## Matriz de trazabilidad
+| ID Req | Descripción del Requisito | Historia de Usuario | Issue GitHub | Commit Relacionado | Test Asociado | Estado |
+|-------|----------------------------|---------------------|--------------|--------------------|---------------|--------|
+| RQ-01 | El sistema debe permitir login de cliente | HU-03 | #12 | c43fd29 | TC-01 Login Valido | ✔ Completado |
+| RQ-02 | Simulación de crédito con cuotas | HU-07 | #25 | f19a7bb | TC-08 Cálculo Cuota | ⚠ En progreso |
+| RQ-03 | Pago Webpay Transbank | HU-11 | #40 | 88ce1d1 | TC-12 Pago Aprobado | ❌ Pendiente |
 
 ## Conclusiones finales
 A pesar del nivel de avance se logró obtener mejoras marginales por sobre las plataformas de solicitud de credito digitales actualmente en el mercado,
