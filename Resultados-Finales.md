@@ -14,7 +14,7 @@
 ## Matriz de trazabilidad
 |       | HU1: Simulación de Préstamo | HU2: Solicitud de préstamo 100% digital | HU3: Desembolso inmediato | HU4: Evaluación de Riesgo Automatizada | HU5: Pago de cuotas | HU6: Interfaz disruptiva y novedosa |
 |-------|----------------------------|---------------------|--------------|--------------------|---------------|--------|
-| Funcionalidad 01: Simulador de préstamos | ✔ |  |  |  |  |  |
+| Funcionalidad 01: Simulador de préstamos | ✔ |  |  |  |  | ✔ |
 | RQ-02 |  |  |  |  |  |  |
 | RQ-03 |  |  |  |  |  |  |
 
