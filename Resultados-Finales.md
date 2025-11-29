@@ -23,12 +23,12 @@ En base a lo descrito en el enunciado, asumimos que la matriz de trazabilidad so
 
 ## Conclusiones finales
 A pesar del nivel de avance se logró obtener mejoras marginales por sobre las plataformas de solicitud de credito digitales actualmente en el mercado,
-demostrando que los diseños y experiencias usuarias de estas dejan que desear. Habiendo dicho eso, el proyecto no logro
+demostrando que los diseños y experiencias usuarias de estas dejan que desear. Habiendo dicho eso, el proyecto no logró
 llegar al nivel deseado en muchas de las historias de usuario, siendo el uso de API's externas y sistemas oficiales
 una gran barrera de entrada, limitando las aspiraciones de cualquier prototipo a demostraciones UI/UX o mock-ups en el mejor de los casos.
 
-Uno de los factores limitantes al desarrollo deseado del proyecto fue una deficiente modularizacion y planificacion previa de los componentes
-a nivel de codigo, siendo estos desarrollados de manera ad-hoc, a pesar de las historias de usuario definidas y toda la documentacion realizada. El uso deficiente de ésta causó los errores a los que nos hemos enfrentado a lo largo del desarrollo del proyecto, de haber sido aprovechada se podria
+Uno de los factores limitantes al desarrollo deseado del proyecto fue una deficiente modularización y planificación previa de los componentes
+a nivel de código, siendo estos desarrollados de manera ad-hoc, a pesar de las historias de usuario definidas y toda la documentación realizada. El uso deficiente de ésta causó los errores a los que nos hemos enfrentado a lo largo del desarrollo del proyecto, de haber sido aprovechada se podría
 haber hecho un uso más eficiente del tiempo de trabajo.
 
-Los avances positivos y destacables pueden ser atribuidos en gran parte a las ocaciones en las que se realizó una division del trabajo efectiva, al distribuir las tareas con asignaciones claras para los integrantes en tareas mas pequeñas, subdividiendo las historias de usuario en sus componentes más trabajables. 
+Los avances positivos y destacables pueden ser atribuidos en gran parte a las ocaciones en las que se realizó una división del trabajo efectiva, al distribuir las tareas con asignaciones claras para los integrantes en tareas mas pequeñas, subdividiendo las historias de usuario en sus componentes más trabajables. 
