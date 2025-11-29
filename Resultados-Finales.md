@@ -15,8 +15,10 @@
 |       | HU1: Simulación de Préstamo | HU2: Solicitud de préstamo 100% digital | HU3: Desembolso inmediato | HU4: Evaluación de Riesgo Automatizada | HU5: Pago de cuotas | HU6: Interfaz disruptiva y novedosa |
 |-------|----------------------------|---------------------|--------------|--------------------|---------------|--------|
 | Funcionalidad 01: Simulador de préstamos | ✔ |  |  |  |  | ✔ |
-| RQ-02 |  |  |  |  |  |  |
-| RQ-03 |  |  |  |  |  |  |
+| Funcionalidad 02: Historial de simulaciones |  |  |  |  |  |  |
+| Funcionalidad 03: Recepción digital de antecedentes y documentos de respaldo |  |  |  |  |  |  |
+| Funcionalidad 04: Frontend disruptivo y novedoso |  |  |  |  |  |  |
+| Funcionalidad 05: Sistema de registro de usuarios y login |  |  |  |  |  |  |
 
 ## Conclusiones finales
 A pesar del nivel de avance se logró obtener mejoras marginales por sobre las plataformas de solicitud de credito digitales actualmente en el mercado,
