@@ -12,7 +12,7 @@
 4. **Validación biométrica y clave única**:Debido a la falta de conexión con las API's de clave única y biometría no pudimos implementar esta función.
 
 ## Matriz de trazabilidad
-| ID Req | Descripción del Requisito | Historia de Usuario | Issue GitHub | Commit Relacionado | Test Asociado | Estado |
+|       | HU1: Simulación de Préstamo | HU2: Solicitud de préstamo 100% digital | HU3: Desembolso inmediato | HU4: Evaluación de Riesgo Automatizada | HU5: Pago de cuotas | HU6: Interfaz disruptiva y novedosa |
 |-------|----------------------------|---------------------|--------------|--------------------|---------------|--------|
 | RQ-01 | El sistema debe permitir login de cliente | HU-03 | #12 | c43fd29 | TC-01 Login Valido | ✔ Completado |
 | RQ-02 | Simulación de crédito con cuotas | HU-07 | #25 | f19a7bb | TC-08 Cálculo Cuota | ⚠ En progreso |
