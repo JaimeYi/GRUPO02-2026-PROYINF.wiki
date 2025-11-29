@@ -16,11 +16,10 @@
 ## Conclusiones finales
 A pesar del nivel de avance se logró obtener mejoras marginales por sobre las plataformas de solicitud de credito digitales actualmente en el mercado,
 demostrando que los diseños y experiencias usuarias de estas dejan que desear. Habiendo dicho eso, el proyecto no logro
-llegar al nivel de avance deseado en muchas de las historias de usuario, siendo el uso de API's externas y sistemas oficiales
-una gran barrera de entrada, limitando las aspiraciones de cualquier prototipo a demostraciones UI/UX.
+llegar al nivel deseado en muchas de las historias de usuario, siendo el uso de API's externas y sistemas oficiales
+una gran barrera de entrada, limitando las aspiraciones de cualquier prototipo a demostraciones UI/UX o mock-ups en el mejor de los casos.
 
-Uno de los factores limitantes al desarrollo deseado del proyecto fue la falta de modularizacion y planificacion previa de los componentes
-a nivel de codigo, siendo estos desarrollados de manera ad-hoc a pesar de las historias de usuario definidas y toda la documentacion,
-no quitandole la reelevancia a esta, su uso deficiente causa los errores a los que nos hemos enfrentado a lo largo del desarrollo de este proyecto.
-Los avances positivos y destacables pueden ser atribuidos en gran parte a la division del trabajo al distribuir las tareas con asignaciones claras para los
-integrantes en tareas mas pequeñas, subdividiendo las historias de usuario en sus componentes más trabajables. 
+Uno de los factores limitantes al desarrollo deseado del proyecto fue una deficiente modularizacion y planificacion previa de los componentes
+a nivel de codigo, siendo estos desarrollados de manera ad-hoc a pesar de las historias de usuario definidas y toda la documentacion realizada, el uso deficiente de ésta causó los errores a los que nos hemos enfrentado a lo largo del desarrollo del proyecto, de haber sido aprovechada se podria
+haber hecho un uso más eficiente del tiempo de trabajo.
+Los avances positivos y destacables pueden ser atribuidos en gran parte a las ocaciones en las que se realizó una division del trabajo efectiva, al distribuir las tareas con asignaciones claras para los integrantes en tareas mas pequeñas, subdividiendo las historias de usuario en sus componentes más trabajables. 
