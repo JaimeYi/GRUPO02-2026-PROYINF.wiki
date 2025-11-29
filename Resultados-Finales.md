@@ -19,6 +19,10 @@
 | Funcionalidad 03: Recepción digital de antecedentes y documentos de respaldo |  |  |  |  |  |  |
 | Funcionalidad 04: Frontend disruptivo y novedoso |  |  |  |  |  |  |
 | Funcionalidad 05: Sistema de registro de usuarios y login |  |  |  |  |  |  |
+| Funcionalidad 06: Desembolso del préstamo a la cuenta bancaria del cliente |  |  |  |  |  |  |
+| Funcionalidad 07: Sistema de scoring automatizado |  |  |  |  |  |  |
+| Funcionalidad 08: Validación de antecedentes (DICOM) |  |  |  |  |  |  |
+| Funcionalidad 09: Validación biométrica y clave única |  |  |  |  |  |  |
 
 ## Conclusiones finales
 A pesar del nivel de avance se logró obtener mejoras marginales por sobre las plataformas de solicitud de credito digitales actualmente en el mercado,
