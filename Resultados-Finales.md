@@ -22,4 +22,5 @@ una gran barrera de entrada, limitando las aspiraciones de cualquier prototipo a
 Uno de los factores limitantes al desarrollo deseado del proyecto fue una deficiente modularizacion y planificacion previa de los componentes
 a nivel de codigo, siendo estos desarrollados de manera ad-hoc, a pesar de las historias de usuario definidas y toda la documentacion realizada. El uso deficiente de ésta causó los errores a los que nos hemos enfrentado a lo largo del desarrollo del proyecto, de haber sido aprovechada se podria
 haber hecho un uso más eficiente del tiempo de trabajo.
+
 Los avances positivos y destacables pueden ser atribuidos en gran parte a las ocaciones en las que se realizó una division del trabajo efectiva, al distribuir las tareas con asignaciones claras para los integrantes en tareas mas pequeñas, subdividiendo las historias de usuario en sus componentes más trabajables. 
