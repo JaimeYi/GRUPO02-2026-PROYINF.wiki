@@ -10,3 +10,5 @@
 2. **Sistema de scoring automatizado**: 
 3. **Validación de antecedentes (DICOM)**: Debido a la falta de conexión con las API's de antecedentes no pudimos implementar esta función.
 4. **Validación biométrica y clave única**:Debido a la falta de conexión con las API's de clave única y biometría no pudimos implementar esta función.
+
+## Matriz de trazabilidad
