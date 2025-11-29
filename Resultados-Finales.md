@@ -12,6 +12,7 @@
 4. **Validación biométrica y clave única**:Debido a la falta de conexión con las API's de clave única y biometría no pudimos implementar esta función.
 
 ## Matriz de trazabilidad
+En base a lo descrito en el enunciado, asumimos que la matriz de trazabilidad solo debe ser sobre las funcionalidades que sí se lograron implementar. A falta de ejemplos claros, asumimos que solo se debe asociar las funcionalidades con las Historias de Usuario y no mostrar el progreso o avance de las mismas a través de simbología debido a la estructura de la matriz.
 |       | HU1: Simulación de Préstamo | HU2: Solicitud de préstamo 100% digital | HU3: Desembolso inmediato | HU4: Evaluación de Riesgo Automatizada | HU5: Pago de cuotas | HU6: Interfaz disruptiva y novedosa |
 |-------|----------------------------|---------------------|--------------|--------------------|---------------|--------|
 | Funcionalidad 01: Simulador de préstamos | ✔ | ✔ |  |  |  | ✔ |
