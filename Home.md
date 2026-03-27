@@ -1,3 +1,4 @@
+# 2025-2
 Los aspectos en los que se ha trabajado se presentan a continuación:
 - [Objetivos y criterios de éxito](https://github.com/JaimeYi/GRUPO04-2025-PROYINF/wiki/Objetivos-y-criterios-de-éxito)
 - [Actores relevantes y diagrama de contexto](https://github.com/JaimeYi/GRUPO04-2025-PROYINF/wiki/Actores-relevantes-y-diagrama-de-contexto)
@@ -15,3 +16,4 @@ Documentación APIs creadas:
 
 Resultado del proyecto:
 - [Resultados](https://github.com/JaimeYi/GRUPO04-2025-PROYINF/wiki/Resultados-Finales)
+# 2026-1
