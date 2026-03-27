@@ -20,3 +20,5 @@ Resultado del proyecto:
 Análisis de los objetivos definidos originalmente
 - [Análisis de los objetivos](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/An%C3%A1lisis-de-los-objetivos-definidos-originalmente)
 - [Autoevaluación del estado del proyecto (SEMAT)](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Autoevaluaci%C3%B3n-del-estado-del-proyecto-(SEMAT))
+- [Discusión de Alphas Prioritarias y Medidas Operacionales](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Discusi%C3%B3n-de-Alphas-Prioritarias-y-Medidas-Operacionales)
+
