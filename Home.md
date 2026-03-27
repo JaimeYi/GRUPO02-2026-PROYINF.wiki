@@ -19,3 +19,4 @@ Resultado del proyecto:
 # 2026-1
 Análisis de los objetivos definidos originalmente
 - [Análisis de los objetivos](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/An%C3%A1lisis-de-los-objetivos-definidos-originalmente)
+- [Autoevaluación del estado del proyecto (SEMAT)](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Autoevaluaci%C3%B3n-del-estado-del-proyecto-(SEMAT))
