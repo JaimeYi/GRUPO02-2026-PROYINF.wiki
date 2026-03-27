@@ -17,3 +17,5 @@ Documentación APIs creadas:
 Resultado del proyecto:
 - [Resultados](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Resultados-Finales)
 # 2026-1
+Análisis de los objetivos definidos originalmente
+- [Análisis de los objetivos](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/An%C3%A1lisis-de-los-objetivos-definidos-originalmente)
