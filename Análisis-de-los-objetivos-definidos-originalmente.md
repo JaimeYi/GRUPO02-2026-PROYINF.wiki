@@ -8,8 +8,8 @@ HU4 | Evaluación de Riesgo Automatizada | Parcialmente implementado | Prototipo
 HU5 | Pago de cuotas | No implementado | Historia de usuario en el backlog | Se tiene conexión con la API de WebPay sin embargo no se tiene la lógica de estas funcionalidades desarrolladas en el backend.
 HU6 | Interfaz disruptiva y novedosa | Implementado | Frontend con paleta de colores, transparencias y microinteracciones visible en el sistema. | Se logró el objetivo de alejarse de la estética de "tonos de grises" típica de la competencia, mejorando la percepción visual.
 
-A partir de lo anterior, ¿Se puede decir que el sistema responde adecuadamente a los objetivos definidos al inicio del proyecto?
-El sistema desarrollado responde de manera parcial a los objetivos planteados al inicio del proyecto.
+A partir de lo anterior, **¿Se puede decir que el sistema responde adecuadamente a los objetivos definidos al inicio del proyecto?**
+Como grupo, consideramos que el sistema desarrollado responde de manera parcial a los objetivos planteados al inicio del proyecto.
 
 **Logros destacados:** Se cumplió con éxito la propuesta de valor relacionada con la experiencia de usuario (UX/UI). Se obtuvo un frontend disruptivo que supera estéticamente a las plataformas tradicionales del mercado, operando junto con un simulador de préstamos y un historial de simulaciones funcionales.
 
