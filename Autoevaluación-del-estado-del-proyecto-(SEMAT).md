@@ -2,7 +2,7 @@
 
 ### Alpha: Opportunity
 *(Estados posibles: Identified > Solution Needed > Value Established > Viable > Addressed > Benefit Accrued)*
-* **Estado Actual:** Addressed 5/6
+* **Estado Actual:** Viable 4/6
 * **Cumplido (En qué vamos):**
     - Está disponible un sistema utilizable que demuestra que aborda la oportunidad.
 * **Pendiente (Qué nos falta para el siguiente estado):**
@@ -13,10 +13,12 @@
 *(Estados posibles: Recognized > Represented > Involved > In Agreement > Satisfied for Deployment > Satisfied in Use)*
 * **Estado Actual:** In Agreement 4/6
 * **Cumplido (En qué vamos):**
-    - Los representantes de los interesados no están de acuerdo en que su input es valorado y respetado por el equipo.
+    - Los representantes de los interesados están de acuerdo en que su aporte es valorado y respetado por el equipo.
+    - Se han acordado expectativas mínimas para el despliegue.
+    - Se han acordado las prioridades según lo indicado.
 * **Pendiente (Qué nos falta para el siguiente estado):**
-    - No se han acordado expectativas mínimas para el despliegue.
-    - No hemos acordado las prioridades aún por lo que no se está de acuerdo sobre estas todavía.
+    - No se ha presentado un feedback desde la visión de los Stakeholders
+    - Los Stakeholders no han dado su aprobación para el despliegue del proyecto
 
 ### Alpha: Requirements
 *(Estados posibles: Conceived > Bounded > Coherent > Acceptable > Addressed > Fulfilled)*
