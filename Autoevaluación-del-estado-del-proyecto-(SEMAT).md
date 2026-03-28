@@ -22,7 +22,7 @@
 
 ### Alpha: Requirements
 *(Estados posibles: Conceived > Bounded > Coherent > Acceptable > Addressed > Fulfilled)*
-* **Estado Actual:** Coherent 3/6
+* **Estado Actual:** Bounded 2/6
 * **Cumplido (En qué vamos):**
   * Los escenarios importantes de uso están definidos.
   * Se comprende el impacto de las soluciones propuestas.
@@ -33,7 +33,7 @@
 
 ### Alpha: Software System
 *(Estados posibles: Architecture Selected > Demonstrable > Usable > Ready > Operational > Retired)*
-* **Estado Actual:** Ready 4/6
+* **Estado Actual:** Usable 3/6
 * **Cumplido (En qué vamos):**
     - La documentación está disponible.
     - Los stakeholders representantes aprobaron el sistema.
