@@ -53,7 +53,7 @@
 
 ### Alpha: Work
 *(Estados posibles: Initiated > Prepared > Started > Under Control > Concluded > Closed)*
-* **Estado Actual:** Initiates 1/6
+* **Estado Actual:** Initiates 1/6 (Incompleto)
 * **Checklist cumplido (En qué vamos):**
   * Se sabe quién es el que solicitó el trabajo.
 * **Pendiente (Qué nos falta para el siguiente estado):**
@@ -63,7 +63,7 @@
 
 ### Alpha: Way-of-Working
 *(Estados posibles: Principles Established > Foundation Established > In Use > In Place > Working Well > Retired)*
-* **Estado Actual:** Principles established 1/6
+* **Estado Actual:** Principles established 1/6 (Incompleto)
 * **Cumplido (En qué vamos):**
   * Las herramientas y las prácticas a utilizar en el proyecto están definidas.
 * **Pendiente (Qué nos falta para el siguiente estado):**
