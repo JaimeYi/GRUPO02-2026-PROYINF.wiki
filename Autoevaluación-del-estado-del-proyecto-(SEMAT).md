@@ -43,7 +43,7 @@
 
 ### Alpha: Team
 *(Estados posibles: Seeded > Formed > Collaborating > Performing > Adjourned)*
-* **Estado Actual:** Seeded 1/6
+* **Estado Actual:** Seeded 1/6 (*Incompleto*)
 * **Checklist cumplido (En qué vamos):**
     - La misión del equipo está definida.
     -  Se ha determinado el tamaño ideal del equipo para abordar el trabajo.
