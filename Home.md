@@ -22,3 +22,5 @@ Análisis de los objetivos definidos originalmente
 - [Autoevaluación del estado del proyecto (SEMAT)](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Autoevaluaci%C3%B3n-del-estado-del-proyecto-(SEMAT))
 - [Discusión de Alphas Prioritarias y Medidas Operacionales](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Discusi%C3%B3n-de-Alphas-Prioritarias-y-Medidas-Operacionales)
 
+
+- [Tablero de Alcance](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Tablero-de-Alcance)
