@@ -24,4 +24,5 @@ Análisis de los objetivos definidos originalmente
 
 
 - [Tablero de Alcance](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Tablero-de-Alcance)
-- [Diagrama de contexto](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Diagrama-de-contexto-2026%E2%80%901)
+- [Diagrama de contexto 2026](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Diagrama-de-contexto-2026%E2%80%901)
+- [Modelo de Dominio 2026](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Modelo-de-Dominio-2026)
