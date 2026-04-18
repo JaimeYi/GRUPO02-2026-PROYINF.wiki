@@ -27,3 +27,4 @@ Análisis de los objetivos definidos originalmente
 - [Diagrama de contexto 2026](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Diagrama-de-contexto-2026%E2%80%901)
 - [Modelo de Dominio 2026](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Modelo-de-Dominio-2026)
 - [Proceso descrito por el cliente](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Proceso-descrito-por-el-cliente)
+- [Planning Poker](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Planning-Poker)
