@@ -35,7 +35,7 @@ El tiempo empleado en cada una de estas tareas se puede ver en la siguiente tabl
 ## GET /api/simulator/suggestedLoan
 
 ### Descripción
-Documentación de las pruebas unitarias para el endpoint de **Sugerencia de Monto Óptimo y Plazo**. Este endpoint personaliza la oferta financiera basándose diferentes valores.
+Documentación de las pruebas unitarias para el endpoint de **Sugerencia de Monto Óptimo y Plazo**. Este endpoint personaliza la oferta financiera basándose en diferentes valores.
 
 **HU Asociada:** HU-8 (Sugerencia de monto óptimo y plazo)
 
