@@ -29,3 +29,5 @@ Análisis de los objetivos definidos originalmente
 - [Proceso descrito por el cliente](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 - [Planning Poker](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Planning-Poker)
 - [**Detalle hito 3**](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Hito-3)
+
+- [Evaluación de Arquitectura](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura)
