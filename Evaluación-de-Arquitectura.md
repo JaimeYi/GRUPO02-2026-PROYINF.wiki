@@ -31,5 +31,5 @@
 * **Trade-offs (Compromisos):**
     * **Ganancia:** Alta *Eficiencia de Memoria RAM* (evitando desbordamientos por procesamiento en memoria de múltiples archivos binarios concurrentes) y estricto cumplimiento de *Seguridad/Privacidad* (los datos confidenciales no se persisten localmente).
     * **Sacrificio:** Se asume una penalización en el *Rendimiento de Escritura/Lectura en Disco* (I/O) al guardar y borrar físicamente el archivo por cada petición, sumado a la latencia de red dependiente del servicio externo de Google AI Studio.
-* **Riesgos Asociados e Integración de Hallazgos del Hito 3 (Defecto TC-004):** Durante las pruebas del Hito 3, la ejecución del caso **TC-004** expuso un riesgo crítico de arquitectura en las fronteras del backend: ante solicitudes con campos numéricos incompletos o corruptos devueltos en la interpretación de la IA, el endpoint respondía erróneamente con un status `200 OK`, propagando datos nulos e inconsistentes al motor de Scoring. 
+* **Riesgos Asociados:** Durante las pruebas del Hito 3, la ejecución del caso TC-004 expuso un riesgo crítico de arquitectura en las fronteras del backend: ante solicitudes con campos numéricos incompletos o corruptos devueltos en la interpretación de la IA, el endpoint respondía erróneamente con un status `200 OK`, propagando datos nulos e inconsistentes al motor de Scoring. 
     
