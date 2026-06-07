@@ -36,3 +36,4 @@ Hito 3:
 
 Hito 4:
 - [Evaluación de Arquitectura](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura)
+- [Tabla de tareas y tiempos asociados](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Tabla-de-tareas-y-tiempos)
