@@ -11,7 +11,7 @@
 
 ---
 
-## Concern 2: Modificabilidad y Parametrización de las Reglas de Negocio (Engine de Scoring)
+## Concern 2: Modificabilidad y Parametrización de las Reglas de Negocio
 
 * **Atributo de Calidad Principal:** Modificabilidad
 * **Descripción del Concern:** El paper guía de ATAM demuestra que la *Modificabilidad* es la preocupación dominante en los sistemas de software. El cliente requiere que las reglas de evaluación de riesgo sean altamente flexibles y adaptables ante cambios en las políticas económicas o comerciales del banco.
