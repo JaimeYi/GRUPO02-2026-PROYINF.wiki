@@ -32,6 +32,7 @@ Hito 2:
 - [Planning Poker](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Planning-Poker)
 
 Hito 3:
-- [**Detalle hito 3**](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Hito-3)
+- [**Detalle hito 3**](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Hito-3)  
+
 Hito 4:
 - [Evaluación de Arquitectura](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura)
