@@ -17,17 +17,20 @@ Documentación APIs creadas:
 Resultado del proyecto:
 - [Resultados](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Resultados-Finales)
 # 2026-1
+Hito 1
 Análisis de los objetivos definidos originalmente
 - [Análisis de los objetivos](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/An%C3%A1lisis-de-los-objetivos-definidos-originalmente)
 - [Autoevaluación del estado del proyecto (SEMAT)](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Autoevaluaci%C3%B3n-del-estado-del-proyecto-(SEMAT))
 - [Discusión de Alphas Prioritarias y Medidas Operacionales](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Discusi%C3%B3n-de-Alphas-Prioritarias-y-Medidas-Operacionales)
 
-
+Hito 2
 - [Tablero de Alcance](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Tablero-de-Alcance)
 - [Diagrama de contexto 2026](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Diagrama-de-contexto-2026%E2%80%901)
 - [Modelo de Dominio 2026](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Modelo-de-Dominio-2026)
 - [Proceso descrito por el cliente](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 - [Planning Poker](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Planning-Poker)
-- [**Detalle hito 3**](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Hito-3)
 
+Hito 3
+- [**Detalle hito 3**](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Hito-3)
+Hito 4
 - [Evaluación de Arquitectura](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Evaluaci%C3%B3n-de-Arquitectura)
