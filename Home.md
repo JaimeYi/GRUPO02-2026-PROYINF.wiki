@@ -39,4 +39,4 @@ Hito 4:
 - [Tabla de tareas y tiempos asociados](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Tabla-de-tareas-y-tiempos)
 
 Hito 5:
-- [Pruebas de cargas]
+- [Pruebas de cargas](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Pruebas-de-cargas)
