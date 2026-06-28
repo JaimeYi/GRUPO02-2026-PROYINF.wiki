@@ -40,3 +40,4 @@ Hito 4:
 
 Hito 5:
 - [Pruebas de cargas](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Pruebas-de-cargas)
+- [Planning Póker]()
