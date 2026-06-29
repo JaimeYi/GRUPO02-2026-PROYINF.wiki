@@ -10,8 +10,10 @@ Se reestimaron las HU's que no fueron desarrolladas en los hitos anteriores, el 
 
 Comparando con la primera revisión de planning póker:
 * HU 7: Gestión de Perfil Financiero y Antecedentes.  
-Sufrió modificaciones. 13 -> 34
+No sufrió modificaciones. 13 -> 13
 * HU 9: Indicador de Probabilidad de Aprobación Previa.  
-No sufrió modificaciones. 13 -> 13
+Sufrió modificaciones. 13 -> 34
 * HU 11: Mensajes Guía y Justificación Dinámica en el Simulador.  
-No sufrió modificaciones. 13 -> 13
+No sufrió modificaciones. 13 -> 13  
+
+Debido a una evaluación del grupo consideramos que la mayor prioridad para avances futuros será la HU 9, ya que coincidimos que esto tendría un mayor impacto en la experiencia de usuario. 
