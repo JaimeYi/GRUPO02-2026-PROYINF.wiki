@@ -42,3 +42,4 @@ Hito 5:
 - [Inspección de Quality Issues](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/blob/main/Proyecto/inspections/reporte_inspeccion_sonarqube.md)
 - [Pruebas de cargas](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Pruebas-de-cargas)
 - [Planning Póker](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Reestimaci%C3%B3n-de-HU)
+- [Tabla de tareas y tiempos asociados](https://github.com/JaimeYi/GRUPO02-2026-PROYINF/wiki/Tabla-de-tareas-y-tiempos.-Hito-5)
